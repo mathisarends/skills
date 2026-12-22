@@ -1,9 +1,9 @@
 ---
 name: write-doc
 description: >
-  Write or revise technical documentation, READMEs, guides, design decisions
-  and specifications. Use when asked to document behavior, write a spec or
-  make an explanation easier to understand and follow.
+  Write or revise technical documentation, guides, design decisions and
+  specifications. Use when asked to document behavior, write a spec or make
+  an explanation easier to understand and follow. Use write-readme for READMEs.
 ---
 
 # Write for someone who was not in the conversation
