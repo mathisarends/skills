@@ -12,7 +12,7 @@ Confirm the request includes merging. A request to prepare a change for manual
 merge belongs to [full-stop](../full-stop/SKILL.md).
 
 1. Follow only [Prepare the change](../full-stop/SKILL.md#prepare-the-change)
-   from full-stop, including verification, Sol review and filing.
+   from full-stop, including verification, review and filing.
 2. Run [babysit-pr](../babysit-pr/SKILL.md) in **babysit and merge** mode.
    Verify that the final diff is covered by the checks and review. If the head
    changes, reassess it before merging. Use the repository's merge strategy.
