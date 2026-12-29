@@ -20,12 +20,10 @@ to use `write-readme` to explain how to run your project locally.
 
 | Skill | What it does |
 | --- | --- |
-| [full-stop](skills/full-stop/SKILL.md) | Implement a change, get a review, open a PR and wait for CI. Leave the merge to you. |
+| [full-stop](skills/full-stop/SKILL.md) | Implement and review a change, open a PR and wait for CI. Leave the merge to you. |
 | [full-send](skills/full-send/SKILL.md) | Run the same workflow and merge when ready. |
-| [sol-loop](skills/sol-loop/SKILL.md) | Review a change with GPT Sol and fix confirmed issues. |
 | [file-pr](skills/file-pr/SKILL.md) | Open or update a GitHub pull request or GitLab merge request. |
 | [babysit-pr](skills/babysit-pr/SKILL.md) | Monitor CI and reviews, then address failures and feedback. |
-| [modernize](skills/modernize/SKILL.md) | Reassess an older PR against its current target and update it. |
 | [release](skills/release/SKILL.md) | Prepare or publish a versioned release using the project's workflow. |
 | [first-principles](skills/first-principles/SKILL.md) | Test assumptions before making a design decision. |
 | [show-me-your-work](skills/show-me-your-work/SKILL.md) | Keep a decision log with evidence during a long task. |
@@ -33,10 +31,10 @@ to use `write-readme` to explain how to run your project locally.
 | [write-readme](skills/write-readme/SKILL.md) | Show what a project does and how to try it. |
 
 Install the delivery workflows together so they can call each other.
-They require access to GPT Sol for review and an authenticated Git host.
+They require an authenticated Git host.
 
 ```sh
-npx skills add mathisarends/skills -g -a codex --skill full-stop full-send sol-loop file-pr babysit-pr
+npx skills add mathisarends/skills -g -a codex --skill full-stop full-send file-pr babysit-pr
 ```
 
 ## Edit skills across projects
