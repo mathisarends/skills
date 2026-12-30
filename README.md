@@ -20,6 +20,8 @@ to use `write-readme` to explain how to run your project locally.
 
 | Skill | What it does |
 | --- | --- |
+| [create-issue](skills/create-issue/SKILL.md) | Write an issue people understand without the code and file it in the right repository. |
+| [triage-issues](skills/triage-issues/SKILL.md) | Decide which issues are worth doing, what belongs together and how to cut the PRs. |
 | [full-stop](skills/full-stop/SKILL.md) | Implement and review a change, open a PR and wait for CI. Leave the merge to you. |
 | [full-send](skills/full-send/SKILL.md) | Run the same workflow and merge when ready. |
 | [file-pr](skills/file-pr/SKILL.md) | Open or update a GitHub pull request or GitLab merge request. |
