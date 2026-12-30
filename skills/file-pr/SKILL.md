@@ -7,19 +7,41 @@ description: >
 
 # File a PR or MR
 
-1. Confirm the source repository, branch and actual target. Fetch the target
-   and inspect the complete change from the merge base, including pending files.
-   Check for an existing request with the same source and target before filing.
-2. Follow the repository's template and title conventions. Lead with the problem
-   and the effect of the fix. Include a short verification section with observed
-   results and gaps. Check the diff and description for secrets or private data
-   before publishing either.
-3. Run relevant checks and update the verification section. Commit only intended
-   changes and push the source branch. Reuse a matching open request and preserve
-   user-written text. After a timeout, check the host before retrying.
-4. Open for review unless a draft was requested or the work is incomplete.
-   Prefer the host integration, otherwise use `gh pr create` or `glab mr create`
-   with explicit source and target. Verify the remote head and return the URL.
+1. Read the full diff against the actual target. If one problem does not
+   explain every changed file, propose a split.
+2. Run the relevant checks. For changed behavior, run the same scenario on the
+   target and on this branch.
+3. Check the diff and body for secrets, then push only intended changes. Update
+   an existing request instead of opening a second one, and keep text the user
+   wrote. Return the URL.
 
-Continue with [babysit-pr](../babysit-pr/SKILL.md) only when requested by the
-user or the calling workflow. Filing alone grants no merge permission.
+Filing alone grants no merge permission.
+
+## Title
+
+Conventional commit naming the effect: `fix(client): lights no longer flicker
+after reconnect`, not `fix(client): add debounce to EventStream`.
+
+## Body
+
+A repository template takes precedence. Routine changes such as dependency bumps
+get one sentence. Everything else, at most 15 lines plus proof:
+
+```markdown
+## Problem
+<what goes wrong or was not possible, and for whom>
+
+## Change
+<how behavior differs now>
+
+## Proof
+**Before:** <observed output, or screenshot for UI>
+**After:** <observed output, or screenshot for UI>
+**Not verified:** <gaps; omit if none>
+
+## Breaking
+<old call → new call; omit if none>
+```
+
+If there is no meaningful before, as with new features or refactors, show only
+what you ran and its result.
